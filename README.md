@@ -1,4 +1,31 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Next.js Mini Project 2 🚀
+
+A full-stack Notes App built with Next.js featuring complete CRUD operations — Create, Read, Update, and Delete notes. This project helped me understand backend integration, API routes, and database operations in modern web development.
+
+## ✨ Features
+- Create Notes
+- Read Notes
+- Update Notes
+- Delete Notes
+- REST API Integration
+- Responsive UI
+
+## 📚 What I Learned
+- CRUD Operations
+- API Routes in Next.js
+- Backend Integration
+- Data Management
+- Full-Stack Development Basics
+
+## 🛠️ Tech Stack
+- Next.js
+- React.js
+- JavaScript
+- MongoDB
+- Tailwind CSS
+
+## 🎯 Purpose
+This project is part of my Next.js learning journey to understand how frontend and backend work together in a full-stack application.
 
 ## Getting Started
 
